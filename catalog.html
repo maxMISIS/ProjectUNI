@@ -1,0 +1,52 @@
+<html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<ul class="menu">
+    <li><a href="index.html">Главная</a></li>
+    <li><a href="catalog.html">Каталог</a></li>
+</ul>
+
+<hr>
+
+<h1>Каталог</h1>
+
+<p>
+    Фильтр:
+    <select id="filter">
+        <option value="all">Все товары</option>
+        <option value="shoes">Скальники</option>
+        <option value="chalk">Магнезия</option>
+    </select>
+</p>
+
+<p class="product" data-category="shoes">
+    <img src="img/Tenaya.jpeg" alt="Скальники" width="300"><br>
+    <a href="Tenaya.html">Скальники</a><br>
+    Цена: 20000 руб.<br>
+    <button class="add-btn" data-name="Скальники" data-price="20000">Добавить в корзину</button>
+</p>
+
+<p class="product" data-category="chalk">
+    <img src="img/Chalk.jpg" alt="Магнезия" width="300"><br>
+    <a href="Chalk.html">Магнезия</a><br>
+    Цена: 500 руб.<br>
+    <button class="add-btn" data-name="Магнезия" data-price="500">Добавить в корзину</button>
+</p>
+
+<hr>
+
+<h2>Корзина</h2>
+<ul id="cart-list"></ul>
+<p id="total">Итого: 0 руб.</p>
+<button id="clear-btn">Очистить корзину</button>
+<button id="pay-btn">Оплатить</button>
+
+<hr>
+<p>&copy; Все права защищены</p>
+
+<script src="script.js"></script>
+</body>
+</html>
